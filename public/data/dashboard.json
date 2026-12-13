@@ -6,7 +6,7 @@
     "longitude": 2.159,
     "timezone": "Europe/Madrid"
   },
-  "generated_at": "2026-12-13T00:00:10.535513+01:00",
+  "generated_at": "2026-12-13T23:44:39.264518+01:00",
   "sections": {
     "alerts": {
       "status": "ok",
@@ -23,8 +23,8 @@
             "distance": 0.04978206381271066,
             "latitude": 41.429554,
             "longitude": 2.158948,
-            "bikes": 14,
-            "docks": 14,
+            "bikes": 13,
+            "docks": 15,
             "installed": true,
             "renting": true,
             "returning": true
@@ -35,8 +35,8 @@
             "distance": 0.22275390465225847,
             "latitude": 41.43061,
             "longitude": 2.156455,
-            "bikes": 10,
-            "docks": 18,
+            "bikes": 17,
+            "docks": 11,
             "installed": true,
             "renting": true,
             "returning": true
@@ -47,8 +47,8 @@
             "distance": 0.22744488894232084,
             "latitude": 41.429723,
             "longitude": 2.161703,
-            "bikes": 12,
-            "docks": 8,
+            "bikes": 0,
+            "docks": 20,
             "installed": true,
             "renting": true,
             "returning": true
@@ -59,8 +59,8 @@
             "distance": 0.38182392186748443,
             "latitude": 41.428313,
             "longitude": 2.162989,
-            "bikes": 2,
-            "docks": 22,
+            "bikes": 13,
+            "docks": 10,
             "installed": true,
             "renting": true,
             "returning": true
@@ -71,8 +71,8 @@
             "distance": 0.4938666444641714,
             "latitude": 41.433326,
             "longitude": 2.162926,
-            "bikes": 4,
-            "docks": 20,
+            "bikes": 15,
+            "docks": 11,
             "installed": true,
             "renting": true,
             "returning": true
@@ -88,7 +88,7 @@
         "date": "2026-12-13",
         "currency": "EUR",
         "unit": "kWh",
-        "average_eur_kwh": 0.20701458333333334,
+        "average_eur_kwh": 0.2072448,
         "minimum_eur_kwh": 0.14268,
         "maximum_eur_kwh": 0.26027999999999996,
         "cheapest_hours": [
@@ -217,6 +217,11 @@
             "time": "2026-12-13T23:00:00+01:00",
             "hour": "23:00",
             "price_eur_kwh": 0.22735
+          },
+          {
+            "time": "2026-12-14T00:00:00+01:00",
+            "hour": "00:00",
+            "price_eur_kwh": 0.21277000000000001
           }
         ],
         "source": "Red Eléctrica (ESIOS)",
