@@ -6,7 +6,7 @@
     "longitude": 2.159,
     "timezone": "Europe/Madrid"
   },
-  "generated_at": "2026-12-22T15:53:34.425525+01:00",
+  "generated_at": "2026-12-23T15:45:02.541328+01:00",
   "sections": {
     "alerts": {
       "status": "ok",
@@ -23,8 +23,8 @@
             "distance": 0.04978206381271066,
             "latitude": 41.429554,
             "longitude": 2.158948,
-            "bikes": 13,
-            "docks": 15,
+            "bikes": 14,
+            "docks": 14,
             "installed": true,
             "renting": true,
             "returning": true
@@ -35,8 +35,8 @@
             "distance": 0.22275390465225847,
             "latitude": 41.43061,
             "longitude": 2.156455,
-            "bikes": 8,
-            "docks": 17,
+            "bikes": 10,
+            "docks": 15,
             "installed": true,
             "renting": true,
             "returning": true
@@ -47,8 +47,8 @@
             "distance": 0.22744488894232084,
             "latitude": 41.429723,
             "longitude": 2.161703,
-            "bikes": 10,
-            "docks": 9,
+            "bikes": 6,
+            "docks": 13,
             "installed": true,
             "renting": true,
             "returning": true
@@ -59,8 +59,8 @@
             "distance": 0.38182392186748443,
             "latitude": 41.428313,
             "longitude": 2.162989,
-            "bikes": 1,
-            "docks": 22,
+            "bikes": 2,
+            "docks": 21,
             "installed": true,
             "renting": true,
             "returning": true
@@ -71,8 +71,8 @@
             "distance": 0.4938666444641714,
             "latitude": 41.433326,
             "longitude": 2.162926,
-            "bikes": 7,
-            "docks": 21,
+            "bikes": 8,
+            "docks": 20,
             "installed": true,
             "renting": true,
             "returning": true
@@ -85,138 +85,138 @@
     "electricity": {
       "status": "ok",
       "data": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "currency": "EUR",
         "unit": "kWh",
-        "average_eur_kwh": 0.20206791666666668,
-        "minimum_eur_kwh": 0.11247,
-        "maximum_eur_kwh": 0.34692,
+        "average_eur_kwh": 0.2145775,
+        "minimum_eur_kwh": 0.1348,
+        "maximum_eur_kwh": 0.31825,
         "cheapest_hours": [
-          "14:00"
+          "03:00"
         ],
         "most_expensive_hours": [
-          "21:00"
+          "20:00"
         ],
         "hours": [
           {
-            "time": "2026-12-22T00:00:00+01:00",
+            "time": "2026-12-23T00:00:00+01:00",
             "hour": "00:00",
-            "price_eur_kwh": 0.16247999999999999
+            "price_eur_kwh": 0.17599
           },
           {
-            "time": "2026-12-22T01:00:00+01:00",
+            "time": "2026-12-23T01:00:00+01:00",
             "hour": "01:00",
-            "price_eur_kwh": 0.13603
+            "price_eur_kwh": 0.16932
           },
           {
-            "time": "2026-12-22T02:00:00+01:00",
+            "time": "2026-12-23T02:00:00+01:00",
             "hour": "02:00",
-            "price_eur_kwh": 0.13054
+            "price_eur_kwh": 0.15578
           },
           {
-            "time": "2026-12-22T03:00:00+01:00",
+            "time": "2026-12-23T03:00:00+01:00",
             "hour": "03:00",
-            "price_eur_kwh": 0.13313999999999998
+            "price_eur_kwh": 0.1348
           },
           {
-            "time": "2026-12-22T04:00:00+01:00",
+            "time": "2026-12-23T04:00:00+01:00",
             "hour": "04:00",
-            "price_eur_kwh": 0.12426999999999999
+            "price_eur_kwh": 0.1389
           },
           {
-            "time": "2026-12-22T05:00:00+01:00",
+            "time": "2026-12-23T05:00:00+01:00",
             "hour": "05:00",
-            "price_eur_kwh": 0.13297
+            "price_eur_kwh": 0.15331
           },
           {
-            "time": "2026-12-22T06:00:00+01:00",
+            "time": "2026-12-23T06:00:00+01:00",
             "hour": "06:00",
-            "price_eur_kwh": 0.13538
+            "price_eur_kwh": 0.17491
           },
           {
-            "time": "2026-12-22T07:00:00+01:00",
+            "time": "2026-12-23T07:00:00+01:00",
             "hour": "07:00",
-            "price_eur_kwh": 0.15918000000000002
+            "price_eur_kwh": 0.19454
           },
           {
-            "time": "2026-12-22T08:00:00+01:00",
+            "time": "2026-12-23T08:00:00+01:00",
             "hour": "08:00",
-            "price_eur_kwh": 0.22591
+            "price_eur_kwh": 0.24421
           },
           {
-            "time": "2026-12-22T09:00:00+01:00",
+            "time": "2026-12-23T09:00:00+01:00",
             "hour": "09:00",
-            "price_eur_kwh": 0.20814
+            "price_eur_kwh": 0.21422
           },
           {
-            "time": "2026-12-22T10:00:00+01:00",
+            "time": "2026-12-23T10:00:00+01:00",
             "hour": "10:00",
-            "price_eur_kwh": 0.24480000000000002
+            "price_eur_kwh": 0.26055
           },
           {
-            "time": "2026-12-22T11:00:00+01:00",
+            "time": "2026-12-23T11:00:00+01:00",
             "hour": "11:00",
-            "price_eur_kwh": 0.21406999999999998
+            "price_eur_kwh": 0.22647
           },
           {
-            "time": "2026-12-22T12:00:00+01:00",
+            "time": "2026-12-23T12:00:00+01:00",
             "hour": "12:00",
-            "price_eur_kwh": 0.18991999999999998
+            "price_eur_kwh": 0.22156
           },
           {
-            "time": "2026-12-22T13:00:00+01:00",
+            "time": "2026-12-23T13:00:00+01:00",
             "hour": "13:00",
-            "price_eur_kwh": 0.1812
+            "price_eur_kwh": 0.22316
           },
           {
-            "time": "2026-12-22T14:00:00+01:00",
+            "time": "2026-12-23T14:00:00+01:00",
             "hour": "14:00",
-            "price_eur_kwh": 0.11247
+            "price_eur_kwh": 0.15487
           },
           {
-            "time": "2026-12-22T15:00:00+01:00",
+            "time": "2026-12-23T15:00:00+01:00",
             "hour": "15:00",
-            "price_eur_kwh": 0.12473000000000001
+            "price_eur_kwh": 0.17299
           },
           {
-            "time": "2026-12-22T16:00:00+01:00",
+            "time": "2026-12-23T16:00:00+01:00",
             "hour": "16:00",
-            "price_eur_kwh": 0.18178999999999998
+            "price_eur_kwh": 0.21096
           },
           {
-            "time": "2026-12-22T17:00:00+01:00",
+            "time": "2026-12-23T17:00:00+01:00",
             "hour": "17:00",
-            "price_eur_kwh": 0.23231
+            "price_eur_kwh": 0.22394999999999998
           },
           {
-            "time": "2026-12-22T18:00:00+01:00",
+            "time": "2026-12-23T18:00:00+01:00",
             "hour": "18:00",
-            "price_eur_kwh": 0.31917
+            "price_eur_kwh": 0.30554000000000003
           },
           {
-            "time": "2026-12-22T19:00:00+01:00",
+            "time": "2026-12-23T19:00:00+01:00",
             "hour": "19:00",
-            "price_eur_kwh": 0.32603
+            "price_eur_kwh": 0.311
           },
           {
-            "time": "2026-12-22T20:00:00+01:00",
+            "time": "2026-12-23T20:00:00+01:00",
             "hour": "20:00",
-            "price_eur_kwh": 0.34487
+            "price_eur_kwh": 0.31825
           },
           {
-            "time": "2026-12-22T21:00:00+01:00",
+            "time": "2026-12-23T21:00:00+01:00",
             "hour": "21:00",
-            "price_eur_kwh": 0.34692
+            "price_eur_kwh": 0.31401999999999997
           },
           {
-            "time": "2026-12-22T22:00:00+01:00",
+            "time": "2026-12-23T22:00:00+01:00",
             "hour": "22:00",
-            "price_eur_kwh": 0.24903999999999998
+            "price_eur_kwh": 0.23498
           },
           {
-            "time": "2026-12-22T23:00:00+01:00",
+            "time": "2026-12-23T23:00:00+01:00",
             "hour": "23:00",
-            "price_eur_kwh": 0.23427
+            "price_eur_kwh": 0.21558000000000002
           }
         ],
         "source": "Red Eléctrica (ESIOS)",
