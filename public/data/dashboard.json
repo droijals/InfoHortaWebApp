@@ -6,7 +6,7 @@
     "longitude": 2.159,
     "timezone": "Europe/Madrid"
   },
-  "generated_at": "2027-01-01T16:43:06.404899+01:00",
+  "generated_at": "2027-01-02T15:22:16.597269+01:00",
   "sections": {
     "alerts": {
       "status": "ok",
@@ -14,16 +14,10 @@
         {
           "meteor": "Vent",
           "type": "Avís",
-          "start": "2027-01-01T00:00Z",
+          "start": "2027-01-02T06:00Z",
           "end": "2027-01-03T05:59Z",
           "danger": null,
           "periods": [
-            {
-              "period": "00-06",
-              "danger": 1,
-              "level": 1,
-              "threshold": "Ratxa màxima > 72 km/h (20 m/s)"
-            },
             {
               "period": "06-12",
               "danger": 1,
@@ -45,8 +39,8 @@
             "distance": 0.04978206381271066,
             "latitude": 41.429554,
             "longitude": 2.158948,
-            "bikes": 0,
-            "docks": 28,
+            "bikes": 10,
+            "docks": 18,
             "installed": true,
             "renting": true,
             "returning": true
@@ -57,8 +51,8 @@
             "distance": 0.22275390465225847,
             "latitude": 41.43061,
             "longitude": 2.156455,
-            "bikes": 0,
-            "docks": 28,
+            "bikes": 2,
+            "docks": 26,
             "installed": true,
             "renting": true,
             "returning": true
@@ -69,8 +63,8 @@
             "distance": 0.22744488894232084,
             "latitude": 41.429723,
             "longitude": 2.161703,
-            "bikes": 1,
-            "docks": 18,
+            "bikes": 0,
+            "docks": 19,
             "installed": true,
             "renting": true,
             "returning": true
@@ -81,8 +75,8 @@
             "distance": 0.38182392186748443,
             "latitude": 41.428313,
             "longitude": 2.162989,
-            "bikes": 1,
-            "docks": 23,
+            "bikes": 2,
+            "docks": 22,
             "installed": true,
             "renting": true,
             "returning": true
@@ -93,8 +87,8 @@
             "distance": 0.4938666444641714,
             "latitude": 41.433326,
             "longitude": 2.162926,
-            "bikes": 3,
-            "docks": 25,
+            "bikes": 4,
+            "docks": 24,
             "installed": true,
             "renting": true,
             "returning": true
@@ -107,138 +101,138 @@
     "electricity": {
       "status": "ok",
       "data": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "currency": "EUR",
         "unit": "kWh",
-        "average_eur_kwh": 0.1354825,
-        "minimum_eur_kwh": 0.08793000000000001,
-        "maximum_eur_kwh": 0.17752,
+        "average_eur_kwh": 0.12124249999999999,
+        "minimum_eur_kwh": 0.09240999999999999,
+        "maximum_eur_kwh": 0.17443999999999998,
         "cheapest_hours": [
-          "10:00"
+          "12:00"
         ],
         "most_expensive_hours": [
-          "00:00"
+          "18:00"
         ],
         "hours": [
           {
-            "time": "2027-01-01T00:00:00+01:00",
+            "time": "2027-01-02T00:00:00+01:00",
             "hour": "00:00",
-            "price_eur_kwh": 0.17752
+            "price_eur_kwh": 0.10182
           },
           {
-            "time": "2027-01-01T01:00:00+01:00",
+            "time": "2027-01-02T01:00:00+01:00",
             "hour": "01:00",
-            "price_eur_kwh": 0.16962
+            "price_eur_kwh": 0.10441
           },
           {
-            "time": "2027-01-01T02:00:00+01:00",
+            "time": "2027-01-02T02:00:00+01:00",
             "hour": "02:00",
-            "price_eur_kwh": 0.16619
+            "price_eur_kwh": 0.10815000000000001
           },
           {
-            "time": "2027-01-01T03:00:00+01:00",
+            "time": "2027-01-02T03:00:00+01:00",
             "hour": "03:00",
-            "price_eur_kwh": 0.15596000000000002
+            "price_eur_kwh": 0.11137999999999999
           },
           {
-            "time": "2027-01-01T04:00:00+01:00",
+            "time": "2027-01-02T04:00:00+01:00",
             "hour": "04:00",
-            "price_eur_kwh": 0.14891
+            "price_eur_kwh": 0.1124
           },
           {
-            "time": "2027-01-01T05:00:00+01:00",
+            "time": "2027-01-02T05:00:00+01:00",
             "hour": "05:00",
-            "price_eur_kwh": 0.14937
+            "price_eur_kwh": 0.11192
           },
           {
-            "time": "2027-01-01T06:00:00+01:00",
+            "time": "2027-01-02T06:00:00+01:00",
             "hour": "06:00",
-            "price_eur_kwh": 0.14767
+            "price_eur_kwh": 0.10906
           },
           {
-            "time": "2027-01-01T07:00:00+01:00",
+            "time": "2027-01-02T07:00:00+01:00",
             "hour": "07:00",
-            "price_eur_kwh": 0.14585
+            "price_eur_kwh": 0.10709
           },
           {
-            "time": "2027-01-01T08:00:00+01:00",
+            "time": "2027-01-02T08:00:00+01:00",
             "hour": "08:00",
-            "price_eur_kwh": 0.14134
+            "price_eur_kwh": 0.10679999999999999
           },
           {
-            "time": "2027-01-01T09:00:00+01:00",
+            "time": "2027-01-02T09:00:00+01:00",
             "hour": "09:00",
-            "price_eur_kwh": 0.11875
+            "price_eur_kwh": 0.10683
           },
           {
-            "time": "2027-01-01T10:00:00+01:00",
+            "time": "2027-01-02T10:00:00+01:00",
             "hour": "10:00",
-            "price_eur_kwh": 0.08793000000000001
+            "price_eur_kwh": 0.10585
           },
           {
-            "time": "2027-01-01T11:00:00+01:00",
+            "time": "2027-01-02T11:00:00+01:00",
             "hour": "11:00",
-            "price_eur_kwh": 0.09212999999999999
+            "price_eur_kwh": 0.09545999999999999
           },
           {
-            "time": "2027-01-01T12:00:00+01:00",
+            "time": "2027-01-02T12:00:00+01:00",
             "hour": "12:00",
-            "price_eur_kwh": 0.09109
+            "price_eur_kwh": 0.09240999999999999
           },
           {
-            "time": "2027-01-01T13:00:00+01:00",
+            "time": "2027-01-02T13:00:00+01:00",
             "hour": "13:00",
-            "price_eur_kwh": 0.09018999999999999
+            "price_eur_kwh": 0.09244
           },
           {
-            "time": "2027-01-01T14:00:00+01:00",
+            "time": "2027-01-02T14:00:00+01:00",
             "hour": "14:00",
-            "price_eur_kwh": 0.09017
+            "price_eur_kwh": 0.09490000000000001
           },
           {
-            "time": "2027-01-01T15:00:00+01:00",
+            "time": "2027-01-02T15:00:00+01:00",
             "hour": "15:00",
-            "price_eur_kwh": 0.09267
+            "price_eur_kwh": 0.10432
           },
           {
-            "time": "2027-01-01T16:00:00+01:00",
+            "time": "2027-01-02T16:00:00+01:00",
             "hour": "16:00",
-            "price_eur_kwh": 0.09268000000000001
+            "price_eur_kwh": 0.12111
           },
           {
-            "time": "2027-01-01T17:00:00+01:00",
+            "time": "2027-01-02T17:00:00+01:00",
             "hour": "17:00",
-            "price_eur_kwh": 0.12486
+            "price_eur_kwh": 0.13913
           },
           {
-            "time": "2027-01-01T18:00:00+01:00",
+            "time": "2027-01-02T18:00:00+01:00",
             "hour": "18:00",
-            "price_eur_kwh": 0.15846000000000002
+            "price_eur_kwh": 0.17443999999999998
           },
           {
-            "time": "2027-01-01T19:00:00+01:00",
+            "time": "2027-01-02T19:00:00+01:00",
             "hour": "19:00",
-            "price_eur_kwh": 0.16646
+            "price_eur_kwh": 0.17216
           },
           {
-            "time": "2027-01-01T20:00:00+01:00",
+            "time": "2027-01-02T20:00:00+01:00",
             "hour": "20:00",
-            "price_eur_kwh": 0.17307
+            "price_eur_kwh": 0.16675
           },
           {
-            "time": "2027-01-01T21:00:00+01:00",
+            "time": "2027-01-02T21:00:00+01:00",
             "hour": "21:00",
-            "price_eur_kwh": 0.16928
+            "price_eur_kwh": 0.16672
           },
           {
-            "time": "2027-01-01T22:00:00+01:00",
+            "time": "2027-01-02T22:00:00+01:00",
             "hour": "22:00",
-            "price_eur_kwh": 0.15677000000000002
+            "price_eur_kwh": 0.16304
           },
           {
-            "time": "2027-01-01T23:00:00+01:00",
+            "time": "2027-01-02T23:00:00+01:00",
             "hour": "23:00",
-            "price_eur_kwh": 0.14464
+            "price_eur_kwh": 0.14123
           }
         ],
         "source": "Red Eléctrica (ESIOS)",
